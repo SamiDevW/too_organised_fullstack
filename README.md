@@ -1,4 +1,4 @@
-# Task Manager Pro
+# Too Organised
 
 A professional, full-stack collaborative task management application built with Node.js, Express, MySQL, and React Native (Expo). This version features a robust project-based system for team collaboration.
 
